@@ -1,0 +1,26 @@
+# Individual data and submission artifacts
+data/*
+!data/.gitkeep
+submissions/*
+!submissions/.gitkeep
+*.csv
+*.csv.gz
+submission-top10*.txt
+
+# Python / Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+catboost_info/
+*.cbm
+*.pkl
+*.joblib
+
+# Local settings
+.env
+.DS_Store
+.vscode/
+.idea/
